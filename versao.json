@@ -1,1 +1,6 @@
-{"codigo": 8, "nome": "1.7.0", "apk": "UGA-OS.apk", "sha256": "7e5017973c069dd6fce4e9479065a9e6c5a9792a637cc372557624d86486c45f"}
+{
+  "codigo": 9,
+  "nome": "1.8.0",
+  "apk": "UGA-OS.apk",
+  "sha256": "aace72c7c77b720a925de4710d2ec7960ea8bbb1a3ac2eb844fceb8a399ca580"
+}
